@@ -12,7 +12,7 @@ dependencies = [
 imagepipe = "imagepipe:cli"
 
 [build-system]
-requires = ["flit_core<4"]
+requires = ["flit_core>=3.11"]
 build-backend = "flit_core.buildapi"
 
 [tool.flit.module]

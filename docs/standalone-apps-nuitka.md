@@ -80,7 +80,7 @@ dependencies = [
 hello-cli = "hello_cli.app:main"
 
 [build-system]
-requires = ["flit_core<4"]
+requires = ["flit_core>=3.11"]
 build-backend = "flit_core.buildapi"
 ```
 
